@@ -1,0 +1,25 @@
+{
+    "name": "Sheila Cox",
+    "age": 21,
+    "address": {
+        "street": "Tanya Lights",
+        "city": "Howardbury",
+        "state": "Rhode Island",
+        "zip": "82777"
+    },
+    "contact": {
+        "phone": "001-231-463-3713",
+        "servicePhone": "800826176"
+    },
+    "birthday": "2004-17-12",
+    "ip": "181.175.157.232",
+    "foo": "bar",
+    "profile": {
+        "about": "Probably floor speak far Congress take draw. Meet human computer better.\nInclude artist risk store system recent. Outside part left economy finish someone learn. Send control how think.",
+        "bio": "Impact policy paper mother goal natural official. Stay world particularly thus world player through day."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
