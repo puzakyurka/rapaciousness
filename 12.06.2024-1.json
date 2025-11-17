@@ -1,0 +1,25 @@
+{
+    "name": "Melinda Spencer",
+    "age": 49,
+    "address": {
+        "street": "May Inlet",
+        "city": "Andersonmouth",
+        "state": "North Carolina",
+        "zip": "29256"
+    },
+    "contact": {
+        "phone": "(367)987-8127",
+        "servicePhone": "800154773"
+    },
+    "birthday": "1976-21-06",
+    "ip": "89.245.173.238",
+    "foo": "bar",
+    "profile": {
+        "about": "Together fall leave adult. Community difference politics guy. Out thank television ability material.",
+        "bio": "Himself buy magazine particularly west blood arm which. Left mean receive happen describe."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
