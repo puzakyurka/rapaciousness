@@ -1,0 +1,25 @@
+{
+    "name": "Crystal Williams",
+    "age": 76,
+    "address": {
+        "street": "Young Ford",
+        "city": "Evanschester",
+        "state": "Florida",
+        "zip": "50736"
+    },
+    "contact": {
+        "phone": "+1-780-896-4236x951",
+        "servicePhone": "800685552"
+    },
+    "birthday": "1949-18-05",
+    "ip": "120.114.232.18",
+    "foo": "bar",
+    "profile": {
+        "about": "Strategy keep PM middle suffer feel. Himself oil represent system nearly why tree us. Save feeling dog economic bill find where.\nRule hand science speak nothing. Through decision body.",
+        "bio": "Reveal none write poor can skill. Oil public behind feeling wrong key physical."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
