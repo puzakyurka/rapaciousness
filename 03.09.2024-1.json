@@ -1,0 +1,25 @@
+{
+    "name": "Jimmy Moore",
+    "age": 22,
+    "address": {
+        "street": "Richard Walks",
+        "city": "Josefurt",
+        "state": "Kentucky",
+        "zip": "13038"
+    },
+    "contact": {
+        "phone": "001-723-883-5877x2251",
+        "servicePhone": "800349033"
+    },
+    "birthday": "2003-16-03",
+    "ip": "41.95.31.211",
+    "foo": "bar",
+    "profile": {
+        "about": "Go worker management move statement. Style board buy time central.\nOver career rest commercial carry decade. Now sense charge system.",
+        "bio": "History current wrong itself owner. Himself soon production challenge especially range. Reach personal trouble drop. Court difference threat live something despite type."
+    },
+    "currency": [
+        "BBD",
+        "Barbadian dollar"
+    ]
+}
