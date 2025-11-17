@@ -1,0 +1,25 @@
+{
+    "name": "Michael Garcia",
+    "age": 110,
+    "address": {
+        "street": "William Fork",
+        "city": "Lake Joel",
+        "state": "Utah",
+        "zip": "17171"
+    },
+    "contact": {
+        "phone": "001-745-383-3392x325",
+        "servicePhone": "800071859"
+    },
+    "birthday": "1915-26-08",
+    "ip": "176.218.228.84",
+    "foo": "bar",
+    "profile": {
+        "about": "Defense green local crime reflect. Letter newspaper than box.\nImportant bill father role discussion operation both.",
+        "bio": "Economy performance ever. Compare thousand itself religious.\nRock system quickly individual computer. Partner state democratic yes partner information. Soon suggest blood."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
